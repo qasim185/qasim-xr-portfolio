@@ -52,9 +52,40 @@
   const inspectorDesc = document.getElementById('inspectorDesc');
   const modelOptions = document.querySelectorAll('.model-option');
 
+  let currentModelKey = 'raptor';
+
+  function applyAerospaceLookDev() {
+    if (!viewer || !viewer.model || currentModelKey !== 'raptor') return;
+    try {
+      const mats = viewer.model.materials || [];
+      mats.forEach((mat, idx) => {
+        const pbr = mat.pbrMetallicRoughness;
+        if (!pbr) return;
+        const name = (mat.name || '').toLowerCase();
+        if (name.includes('chamber') || name.includes('copper') || name.includes('mcc')) {
+          pbr.setBaseColorFactor([0.74, 0.49, 0.25, 1.0]);
+          pbr.setMetallicFactor(0.86);
+          pbr.setRoughnessFactor(0.28);
+        } else if (name.includes('nozzle') || name.includes('bell')) {
+          pbr.setBaseColorFactor([0.24, 0.27, 0.32, 1.0]);
+          pbr.setMetallicFactor(0.84);
+          pbr.setRoughnessFactor(0.36);
+        } else {
+          const shade = idx % 2 === 0 ? 0.62 : 0.50;
+          pbr.setBaseColorFactor([shade, shade + 0.03, shade + 0.07, 1.0]);
+          pbr.setMetallicFactor(0.82);
+          pbr.setRoughnessFactor(0.32);
+        }
+      });
+    } catch (_) {}
+  }
+
+  viewer?.addEventListener('load', applyAerospaceLookDev);
+
   function selectModel(key) {
     const m = MODELS[key];
     if (!m || !viewer) return;
+    currentModelKey = key;
     viewer.setAttribute('src', m.src);
     viewer.setAttribute('poster', m.poster);
     activeModelBadge.textContent = m.badge;
@@ -103,7 +134,7 @@
   if (toggleLightBtn && viewer) {
     toggleLightBtn.addEventListener('click', () => {
       brightLight = !brightLight;
-      viewer.setAttribute('exposure', brightLight ? '1.15' : '0.78');
+      viewer.setAttribute('exposure', brightLight ? '0.82' : '0.52');
       toggleLightBtn.textContent = brightLight ? 'Studio Lighting: Bright' : 'Studio Lighting: Dramatic';
     });
   }

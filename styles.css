@@ -31,6 +31,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip;
 }
 
 body {
@@ -38,7 +39,8 @@ body {
   background-color: var(--bg);
   color: var(--text);
   line-height: 1.65;
-  overflow-x: hidden;
+  overflow-x: clip;
+  width: 100%;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -1360,6 +1362,36 @@ footer {
 }
 
 @media (max-width: 780px) {
+  .container {
+    padding: 0 16px;
+  }
+  .nav-inner {
+    gap: 10px;
+  }
+  .brand {
+    font-size: 0.94rem;
+    gap: 8px;
+  }
+  .nav-hide-mobile {
+    display: none;
+  }
+  .status-pill {
+    font-size: 0.72rem;
+    padding: 6px 11px;
+    max-width: 100%;
+    white-space: normal;
+    line-height: 1.35;
+  }
+  .hero h1 {
+    font-size: 2.05rem;
+  }
+  .hero-lead {
+    font-size: 0.95rem;
+  }
+  .hero-cta .btn {
+    width: 100%;
+    white-space: normal;
+  }
   .nav-links {
     display: none;
     position: absolute;
@@ -1380,7 +1412,7 @@ footer {
     display: inline-flex;
   }
   .hero {
-    padding: 46px 0 44px;
+    padding: 36px 0 40px;
   }
   .hero-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1388,14 +1420,21 @@ footer {
   .mini-projects-grid,
   .timeline,
   .pipeline-grid,
-  .pipeline-flow {
+  .pipeline-flow,
+  .ue5-stats-strip {
     grid-template-columns: 1fr;
   }
+  .sandbox-shell {
+    padding: 14px;
+  }
+  .project-media {
+    padding: 14px;
+  }
   .project-body {
-    padding: 22px 20px;
+    padding: 20px 16px;
   }
   .contact-box {
-    padding: 26px 20px;
+    padding: 24px 16px;
   }
   model-viewer, .viewer-stage {
     min-height: 360px;
