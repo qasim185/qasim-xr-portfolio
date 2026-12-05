@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muhammad Qasim Ayaz — AR/VR, Digital Twin &amp; Game Developer</title>
+  <meta name="description" content="Portfolio of Muhammad Qasim Ayaz — AR/VR, Digital Twin & Game Developer specializing in Unity 6 (URP/ARCore), Unreal Engine 5, Blender, Plasticity 3D, and Substance Painter." />
+  <meta property="og:title" content="Muhammad Qasim Ayaz — AR/VR, Digital Twin & Game Developer" />
+  <meta property="og:description" content="Interactive 3D & AR Engineering Portfolio featuring Unity 6 Aerospace AR Lab, Unity AR PC Builder, UE5 CED Navigation Digital Twin, and live interactive WebGL 3D models." />
+  <meta property="og:image" content="assets/images/aerospace/01-raptor-assembled.png" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">MQ</span>
+        <span>Muhammad Qasim <span class="mono" style="color: var(--cyan); font-size: 0.78rem;">// XR</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#sandbox">3D Lab</a>
+        <a href="#projects">Projects</a>
+        <a href="#pipeline">3D &amp; CAD</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://github.com/qasim185" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+        <a href="assets/resume/Muhammad_Qasim_ATS_Resume_A4.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Resume PDF</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Open to Full-Time Roles &amp; Internships · Remote &amp; Relocation
+          </div>
+
+          <h1>
+            Building Real-Time<br />
+            <span class="gradient-text">AR/VR &amp; Digital Twins</span>
+          </h1>
+
+          <div class="hero-roles">
+            <span class="role-chip">AR / VR Developer</span>
+            <span class="role-chip">Digital Twin Engineer</span>
+            <span class="role-chip">Game Developer</span>
+            <span class="role-chip">3D CAD &amp; Technical Artist</span>
+          </div>
+
+          <p class="hero-lead">
+            Computer Science graduate (BSCS, 3.30 CGPA) combining <strong>Unity 6 (URP &amp; Google ARCore)</strong>,
+            <strong>Unreal Engine 5 (C++ / Blueprints)</strong>, and precision hard-surface asset authoring in
+            <strong>Plasticity 3D</strong>, <strong>Blender</strong>, and <strong>Substance Painter</strong>
+            to engineer interactive spatial training apps, exploded CAD assemblies, and AI-assisted 3D environments.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore Flagship Projects</a>
+            <a href="#sandbox" class="btn btn-secondary">Launch Live 3D Viewer</a>
+            <a href="assets/resume/Muhammad_Qasim_ATS_Resume_A4.pdf" download class="btn btn-amber">Download ATS Resume (A4)</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-card">
+              <div class="metric-val">181<span>+</span></div>
+              <div class="metric-label">AR Aerospace Assembly Parts</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">53<span>+</span></div>
+              <div class="metric-label">Modular 3D PC Hardware Assets</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">95<span>%</span></div>
+              <div class="metric-label">UE5 Final Year Project Grade</div>
+            </div>
+            <div class="metric-card">
+              <div class="metric-val">2<span>×</span></div>
+              <div class="metric-label">Verified Coursera XR Certs</div>
+            </div>
+          </div>
+        </div>
+
+        <aside class="profile-card">
+          <div class="portrait-frame">
+            <img src="assets/images/qasim-avatar.jpg" alt="Muhammad Qasim Ayaz — AR/VR and Digital Twin Developer" />
+            <div class="portrait-badge">
+              <div>
+                <div class="name">Muhammad Qasim Ayaz</div>
+                <div class="sub mono">Unity 6 · UE5 · Plasticity · Blender</div>
+              </div>
+              <span class="mono" style="font-size: 0.72rem; color: #6ee7b7;">BSCS '24</span>
+            </div>
+          </div>
+          <div class="profile-specs">
+            <div class="spec-row">
+              <div class="spec-key">Engines</div>
+              <div class="spec-val">Unity 6 · Unreal 5</div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-key">3D / CAD</div>
+              <div class="spec-val">Plasticity · Blender · SP</div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-key">XR Stack</div>
+              <div class="spec-val">ARCore · OpenXR · MediaPipe</div>
+            </div>
+            <div class="spec-row">
+              <div class="spec-key">Location</div>
+              <div class="spec-val">Pakistan (Remote / Global)</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive 3D WebGL & WebAR Asset Lab -->
+    <section id="sandbox">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">01 // Interactive 3D &amp; WebAR Asset Inspector</div>
+            <h2>Inspect Real Unity Project Assets Live</h2>
+          </div>
+          <p class="section-desc">
+            Orbit, zoom, and inspect actual production <code>.glb</code> models directly from my
+            <strong>Aerospace AR Lab</strong> and <strong>Unity AR PC Builder</strong> projects right in the browser — or tap AR on mobile.
+          </p>
+        </div>
+
+        <div class="sandbox-shell">
+          <div class="viewer-stage">
+            <div class="viewer-overlay-top">
+              <div class="viewer-pill">
+                <span style="color: var(--cyan);">●</span>
+                <span id="activeModelBadge">SpaceX Raptor Engine (170 Parts)</span>
+              </div>
+              <div class="viewer-pill mono" id="activeModelSize">3.19 MB · GLB</div>
+            </div>
+
+            <model-viewer
+              id="portfolioViewer"
+              src="assets/models/raptor-engine.glb"
+              poster="assets/images/aerospace/01-raptor-assembled.png"
+              alt="Interactive 3D SpaceX Raptor Rocket Engine"
+              camera-controls
+              auto-rotate
+              auto-rotate-delay="1200"
+              shadow-intensity="1.15"
+              exposure="1.15"
+              environment-image="neutral"
+              ar
+              ar-modes="webxr scene-viewer quick-look"
+              interaction-prompt="auto"
+              loading="eager"
+            >
+              <button slot="ar-button" class="ar-launch-btn" style="position:absolute; bottom:14px; right:14px;">
+                View in AR
+              </button>
+            </model-viewer>
+
+            <div class="viewer-controls-bar">
+              <div class="viewer-controls-group">
+                <button class="ctrl-btn active" id="toggleRotateBtn">Auto-Rotate: ON</button>
+                <button class="ctrl-btn" id="resetCamBtn">Reset Camera</button>
+                <button class="ctrl-btn" id="toggleLightBtn">Studio Lighting: Bright</button>
+              </div>
+              <span class="viewer-pill mono" style="font-size: 0.7rem;">Drag to Orbit · Scroll to Zoom</span>
+            </div>
+          </div>
+
+          <div class="sandbox-sidebar">
+            <div class="model-selector" id="modelSelector">
+              <button class="model-option active" data-model="raptor">
+                <div class="model-opt-head">
+                  <span class="model-opt-title">SpaceX Raptor Engine</span>
+                  <span class="model-opt-tag">Aerospace AR</span>
+                </div>
+                <div class="model-opt-sub">170-part FFSC rocket engine · 8 subsystems · 13 alloy PBR materials</div>
+              </button>
+
+              <button class="model-option" data-model="gpu">
+                <div class="model-opt-head">
+                  <span class="model-opt-title">GeForce RTX Graphics Card</span>
+                  <span class="model-opt-tag">PC Builder</span>
+                </div>
+                <div class="model-opt-sub">Modular PCIe x16 GPU asset with shroud, backplate &amp; heatsink fins</div>
+              </button>
+
+              <button class="model-option" data-model="cooler">
+                <div class="model-opt-head">
+                  <span class="model-opt-title">CPU Tower Heatsink &amp; Cooler</span>
+                  <span class="model-opt-tag">PC Builder</span>
+                </div>
+                <div class="model-opt-sub">Thermal dissipation mount linked to live temperature benchmark engine</div>
+              </button>
+
+              <button class="model-option" data-model="psu">
+                <div class="model-opt-head">
+                  <span class="model-opt-title">Modular PC Power Supply</span>
+                  <span class="model-opt-tag">PC Builder</span>
+                </div>
+                <div class="model-opt-sub">Wattage-validated power delivery unit with cable interlock validation</div>
+              </button>
+            </div>
+
+            <div class="model-inspector-box">
+              <h4 id="inspectorTitle">Engineering Asset Notes</h4>
+              <p id="inspectorDesc">
+                Full-Flow Staged Combustion methalox engine asset prepared for Unity 6 URP &amp; Google ARCore.
+                Features radial/axial subsystem explosion vectors, cyan holographic ghost sockets, and brushed Inconel/copper PBR look-dev.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Flagship Projects -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">02 // Featured Production Projects</div>
+            <h2>AR/VR, Digital Twins &amp; Real-Time 3D Systems</h2>
+          </div>
+          <p class="section-desc">
+            Every screenshot below is captured directly from my live Unity 6 builds. Click any preview image to inspect in full-screen high resolution.
+          </p>
+        </div>
+
+        <div class="project-stack">
+          <!-- PROJECT 1: AEROSPACE AR LAB -->
+          <article class="project-card" id="project-aerospace">
+            <div class="project-grid">
+              <div class="project-media">
+                <div class="main-shot-wrap" data-lightbox-group="aerospace" data-index="0">
+                  <img id="aeroMainImg" src="assets/images/aerospace/01-raptor-assembled.png" alt="Aerospace AR Lab SpaceX Raptor Engine" />
+                  <div class="shot-caption-bar">
+                    <span id="aeroCaption">SpaceX Raptor Engine — Assembled Studio &amp; Knowledge Inspector (170 Parts)</span>
+                    <span class="zoom-hint">Click to Expand</span>
+                  </div>
+                </div>
+                <div class="thumb-strip" id="aeroThumbs">
+                  <button class="thumb-btn active" data-idx="0" aria-label="Raptor Assembled"><img src="assets/images/aerospace/01-raptor-assembled.png" alt="Raptor Assembled" /></button>
+                  <button class="thumb-btn" data-idx="1" aria-label="Raptor Exploded"><img src="assets/images/aerospace/02-raptor-exploded.png" alt="Raptor Exploded" /></button>
+                  <button class="thumb-btn" data-idx="2" aria-label="Ghost Socket Disassembly"><img src="assets/images/aerospace/03-raptor-ghost-socket.png" alt="Ghost Socket Disassembly" /></button>
+                  <button class="thumb-btn" data-idx="3" aria-label="Babbage Station Exploded"><img src="assets/images/aerospace/04-babbage-station-exploded.png" alt="Babbage Station Exploded" /></button>
+                  <button class="thumb-btn" data-idx="4" aria-label="Side by Side Showcase"><img src="assets/images/aerospace/05-side-by-side-showcase.png" alt="Side by Side Showcase" /></button>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-kicker">
+                  <span class="project-num">PROJECT 01 // UNITY 6 + ARCORE</span>
+                  <span class="project-badge">Android APK v0.1.0 Live</span>
+                </div>
+                <h3>Aerospace AR CAD Lab</h3>
+                <p class="project-summary">
+                  Interactive 6-DoF Augmented Reality &amp; Desktop aerospace engineering lab built in <strong>Unity 6 (URP 17.6)</strong>.
+                  Explore, explode, disassemble, and reassemble a <strong>170-part SpaceX Raptor Engine</strong> and an
+                  <strong>11-module Babbage Space Station</strong> on any real-world desk or floor.
+                </p>
+                <ul class="feature-list">
+                  <li><strong>Dual High-Detail CAD Assemblies:</strong> 170 Raptor engine parts across 8 subsystems (13 machined PBR alloy materials) + 11 Babbage Station modules (183 Sobel normal-mapped PBR materials).</li>
+                  <li><strong>Native AR Foundation 6.6 &amp; ARCore:</strong> Horizontal plane detection, 3D ring reticle tap-to-place with <code>ARAnchor</code>, Float-in-Front mode, 360° physical walk-around, and 2-finger pinch-scale/twist-rotate.</li>
+                  <li><strong>Exploded View &amp; Magnetic Ghost Sockets:</strong> Subsystem-aware 0–100% cutaway slider, drag-to-remove disassembly, and holographic cyan/green magnetic snap-back reassembly.</li>
+                  <li><strong>Engineering Knowledge Inspector:</strong> Live part telemetry showing function, operating pressures/temperatures, materials, and step-by-step assembly order.</li>
+                </ul>
+                <div class="tech-pills">
+                  <span class="pill">Unity 6 (6000.6)</span>
+                  <span class="pill">URP 17.6</span>
+                  <span class="pill">AR Foundation 6.6</span>
+                  <span class="pill">Google ARCore</span>
+                  <span class="pill">C# / IL2CPP</span>
+                  <span class="pill">glTFast</span>
+                  <span class="pill">Procedural PBR</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/qasim185/aerospace-ar-lab" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub Repo</a>
+                  <a href="https://github.com/qasim185/aerospace-ar-lab/releases/tag/v0.1.0" target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm">Download Android APK</a>
+                  <a href="#sandbox" class="btn btn-secondary btn-sm" data-jump-model="raptor">Inspect 3D Model ↑</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 2: UNITY AR PC BUILDER -->
+          <article class="project-card" id="project-pcbuilder">
+            <div class="project-grid">
+              <div class="project-media">
+                <div class="scene-tabs" id="pcSceneTabs">
+                  <button class="scene-tab active" data-scene="all">All 2 Scenes (7 Shots)</button>
+                  <button class="scene-tab" data-scene="scene1">Scene 1: Interactive Builder</button>
+                  <button class="scene-tab" data-scene="scene2">Scene 2: Knowledge &amp; AR View</button>
+                </div>
+                <div class="main-shot-wrap" data-lightbox-group="pcbuilder" data-index="0">
+                  <img id="pcMainImg" src="assets/images/pc-builder/scene1_interior_closeup.png" alt="Unity AR PC Builder Interior Hardware Close-Up" />
+                  <div class="shot-caption-bar">
+                    <span id="pcCaption">Scene 1 — Interior Hardware Close-Up (MSI B450 TOMAHAWK MAX &amp; GeForce RTX GPU)</span>
+                    <span class="zoom-hint">Click to Expand</span>
+                  </div>
+                </div>
+                <div class="thumb-strip" id="pcThumbs"></div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-kicker">
+                  <span class="project-num">PROJECT 02 // UNITY 6 + ARCORE + MEDIAPIPE</span>
+                  <span class="project-badge">2 Interactive Scenes</span>
+                </div>
+                <h3>Unity AR PC Builder Simulator</h3>
+                <p class="project-summary">
+                  Dual-scene <strong>3D &amp; Augmented Reality PC Assembly Simulator and Hardware Education Lab</strong> built in Unity 6 (URP).
+                  Directly translates 9+ years of real-world computer hardware engineering into a physically accurate digital twin with real compatibility validation.
+                </p>
+                <ul class="feature-list">
+                  <li><strong>Scene 1 — Interactive Build &amp; Simulation (<code>ExportsScene1</code>):</strong> 53+ ScriptableObject hardware parts across 10 categories, real CPU/Motherboard socket matching (AM4/AM5/LGA 1700), thermal paste, power cables, fastener mounting, and safety interlocks.</li>
+                  <li><strong>Thermal Benchmark &amp; Virtual Monitor BIOS:</strong> Dynamic CPU/GPU heat dissipation with 95°C overheat protection, fan RPM curves, RGB controller, and interactive BIOS boot screen.</li>
+                  <li><strong>Scene 2 — 3D Knowledge View (<code>KnowledgeViewScene</code>):</strong> Dynamic cyan holographic callout lines, exploded 9-part hardware showcase, and zero-latency Neural Voice Guide (<code>en-GB-RyanNeural</code>).</li>
+                  <li><strong>6-DoF ARCore &amp; MediaPipe Hand Tracking:</strong> Anchor full PC builds onto real floors/desks in ARCore with native on-device 21-joint MediaPipe mid-air gesture tracking.</li>
+                </ul>
+                <div class="tech-pills">
+                  <span class="pill">Unity 6 (URP)</span>
+                  <span class="pill">C# Architecture</span>
+                  <span class="pill">ARCore 6-DoF</span>
+                  <span class="pill">MediaPipe 21-Joint</span>
+                  <span class="pill">Neural Voice Guide</span>
+                  <span class="pill">Thermal &amp; BIOS Sim</span>
+                  <span class="pill">Blender GLB</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/qasim185/Unity-AR-PC-Builder" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub Repo</a>
+                  <a href="https://github.com/qasim185/Unity-AR-PC-Builder/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">System Architecture</a>
+                  <a href="#sandbox" class="btn btn-secondary btn-sm" data-jump-model="gpu">Inspect GPU in 3D ↑</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJECT 3: UNREAL ENGINE 5 FYP — CED NAVIGATION -->
+          <article class="project-card" id="project-ue5">
+            <div class="project-grid">
+              <div class="project-media">
+                <div class="ue5-blueprint-stage">
+                  <div class="ue5-header-bar">
+                    <div>
+                      <div class="mono" style="font-size: 0.72rem; color: var(--cyan);">UNREAL ENGINE 5 // ARCHITECTURAL DIGITAL TWIN</div>
+                      <h4 style="font-size: 1.15rem; margin-top: 2px;">CED Navigation — University Campus Digital Twin</h4>
+                    </div>
+                    <span class="project-badge gold">4.00 GPA · 95%</span>
+                  </div>
+
+                  <div class="pipeline-flow">
+                    <div class="pipe-node">
+                      <div class="pipe-step">STAGE 01 // CAD &amp; 3D</div>
+                      <h5>AutoCAD → SketchUp → Blender</h5>
+                      <p>Converted 2D architectural floor plans into scaled 3D campus buildings and consolidated ~30,000 raw meshes in 3ds Max &amp; Blender.</p>
+                    </div>
+                    <div class="pipe-node">
+                      <div class="pipe-step">STAGE 02 // PBR &amp; LOOK-DEV</div>
+                      <h5>Plasticity · Substance · Quixel</h5>
+                      <p>Authored architectural props and physically based textures imported seamlessly into UE5 via Datasmith.</p>
+                    </div>
+                    <div class="pipe-node">
+                      <div class="pipe-step">STAGE 03 // AI ASSISTANT</div>
+                      <h5>MetaHuman + Convai AI</h5>
+                      <p>Voice &amp; chat conversational NLU guide using Google Speech-to-Text for multi-turn room queries and live directions.</p>
+                    </div>
+                    <div class="pipe-node">
+                      <div class="pipe-step">STAGE 04 // NAVIGATION</div>
+                      <h5>NavMesh · Behavior Trees · UMG</h5>
+                      <p>Dynamic pathfinding, multi-camera perspective switching, LOD optimization, and hybrid SaveGame + Firebase data layer.</p>
+                    </div>
+                  </div>
+
+                  <div class="ue5-stats-strip">
+                    <div class="ue5-stat">
+                      <div class="v">~30K→Opt</div>
+                      <div class="k">Meshes Consolidated</div>
+                    </div>
+                    <div class="ue5-stat">
+                      <div class="v">94–95%</div>
+                      <div class="k">FYP I &amp; II Grade</div>
+                    </div>
+                    <div class="ue5-stat">
+                      <div class="v">DX12 .EXE</div>
+                      <div class="k">Playable Demo Build</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="project-body">
+                <div class="project-kicker">
+                  <span class="project-num">PROJECT 03 // UNREAL ENGINE 5 FYP</span>
+                  <span class="project-badge gold">BSCS Capstone · 4.00 GPA</span>
+                </div>
+                <h3>CED Navigation — UE5 AI Campus Digital Twin</h3>
+                <p class="project-summary">
+                  Interactive photorealistic architectural visualization and <strong>AI-driven indoor/outdoor campus navigation system</strong>
+                  developed in <strong>Unreal Engine 5</strong> as my BSCS Final Year Project at University of Swabi.
+                </p>
+                <ul class="feature-list">
+                  <li><strong>End-to-End CAD-to-UE5 Digital Twin Pipeline:</strong> Translated university AutoCAD blueprints through SketchUp Pro, Blender, Plasticity 3D, Substance Painter, and 3ds Max via Datasmith into UE5.</li>
+                  <li><strong>Conversational MetaHuman Guide:</strong> Integrated <strong>Convai AI</strong> (NLU + Google Speech-to-Text) with Unreal MetaHuman for natural voice/text campus Q&amp;A and contextual guidance.</li>
+                  <li><strong>Real-Time Performance Optimization:</strong> Consolidated ~30,000 heavy architectural meshes, built custom LOD tiers, and tuned lighting for smooth interactive exploration.</li>
+                  <li><strong>Multi-View UMG &amp; Pathfinding:</strong> Built Unreal NavMesh + Behavior Tree navigation alongside UMG camera-switching HUD and hybrid local SaveGame + Firebase persistence.</li>
+                </ul>
+                <div class="tech-pills">
+                  <span class="pill">Unreal Engine 5</span>
+                  <span class="pill">C++ &amp; Blueprints</span>
+                  <span class="pill">MetaHuman</span>
+                  <span class="pill">Convai AI</span>
+                  <span class="pill">Datasmith</span>
+                  <span class="pill">Plasticity 3D</span>
+                  <span class="pill">Blender</span>
+                  <span class="pill">Substance Painter</span>
+                  <span class="pill">AutoCAD / 3ds Max</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/qasim185/Interactive-Architectural-Visualization-FYP-2024-" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">GitHub Repo</a>
+                  <a href="https://drive.google.com/drive/folders/1SnNNIIUm9DIY_OStkxcK8Y7F-Awpsp2k?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-amber btn-sm">Download Windows Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Additional Software Projects -->
+        <div class="mini-projects-grid">
+          <article class="mini-card">
+            <div class="project-kicker">
+              <span class="project-num">MOBILE ENGINEERING // FLUTTER &amp; DART</span>
+              <span class="project-badge">35 Unit Tests Passing</span>
+            </div>
+            <h4>RoshanGhar — Offline-First Solar Engineering &amp; ROI Auditor</h4>
+            <p>
+              Deterministic engineering calculator built in Flutter/Dart for regional solar system sizing, LiFePO4/Tubular battery wiring topologies,
+              inverter surge headroom checks, multi-lingual UX (English/Urdu), and on-device PDF Bill of Materials export.
+            </p>
+            <div class="tech-pills" style="margin-bottom: 8px;">
+              <span class="pill">Flutter 3</span>
+              <span class="pill">Dart</span>
+              <span class="pill">PDF BOM Export</span>
+              <span class="pill">Offline-First</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/qasim185/RoshanGhar" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Repo</a>
+              <a href="https://drive.google.com/drive/folders/1MZqfQNH0GD1WS7Zor_VbcXOIl7jqOF0_?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Video Demo</a>
+            </div>
+          </article>
+
+          <article class="mini-card">
+            <div class="project-kicker">
+              <span class="project-num">OPEN-SOURCE APP // FLUTTER</span>
+              <span class="project-badge">Cross-Platform Android</span>
+            </div>
+            <h4>Flutter Global CGPA Calculator</h4>
+            <p>
+              Customizable academic CGPA calculator engineered to support diverse international university grading formulas across full 8-semester cycles
+              with modular formula adapters and optional Google Mobile Ads integration.
+            </p>
+            <div class="tech-pills" style="margin-bottom: 8px;">
+              <span class="pill">Flutter</span>
+              <span class="pill">Dart</span>
+              <span class="pill">Android</span>
+              <span class="pill">AdMob</span>
+            </div>
+            <div class="project-actions">
+              <a href="https://github.com/qasim185/Flutter_cgpa_global_calculator" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub Repo</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D, CAD & XR Technical Stack -->
+    <section id="pipeline">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">03 // Technical Capabilities &amp; 3D Asset Pipeline</div>
+            <h2>From Hard-Surface CAD to Real-Time XR</h2>
+          </div>
+          <p class="section-desc">
+            Full-stack technical artist and XR developer workflow spanning NURBS CAD modeling, game-ready mesh optimization, PBR look-dev, and production C#/C++ engine programming.
+          </p>
+        </div>
+
+        <div class="pipeline-grid">
+          <div class="discipline-card">
+            <div class="disc-icon">01</div>
+            <h3>Hard-Surface &amp; NURBS CAD</h3>
+            <p>Precision mechanical &amp; architectural hard-surface modeling engineered for clean boolean geometry and real-world tolerances.</p>
+            <div class="skill-tags">
+              <span class="skill-tag highlight">Plasticity 3D</span>
+              <span class="skill-tag">Fusion 360</span>
+              <span class="skill-tag">AutoCAD</span>
+              <span class="skill-tag">SketchUp Pro</span>
+              <span class="skill-tag">Photogrammetry</span>
+            </div>
+          </div>
+
+          <div class="discipline-card">
+            <div class="disc-icon">02</div>
+            <h3>3D Authoring &amp; Optimization</h3>
+            <p>Game-ready retopology, UV unwrapping, draw-call batching, hierarchy alignment, and lightweight glTF/GLB &amp; Datasmith export.</p>
+            <div class="skill-tags">
+              <span class="skill-tag highlight">Blender</span>
+              <span class="skill-tag">3ds Max</span>
+              <span class="skill-tag">glTF / GLB</span>
+              <span class="skill-tag">Datasmith</span>
+              <span class="skill-tag">LOD Pipelines</span>
+              <span class="skill-tag">Python (bpy)</span>
+            </div>
+          </div>
+
+          <div class="discipline-card">
+            <div class="disc-icon">03</div>
+            <h3>PBR Texturing &amp; Look-Dev</h3>
+            <p>Physically based metallic/roughness material authoring, baked micro-detail normals, HDR reflection cubemaps, and URP shaders.</p>
+            <div class="skill-tags">
+              <span class="skill-tag highlight">Substance Painter</span>
+              <span class="skill-tag">Quixel Bridge</span>
+              <span class="skill-tag">URP Shaders</span>
+              <span class="skill-tag">PBR Materials</span>
+              <span class="skill-tag">Figma UI/UX</span>
+            </div>
+          </div>
+
+          <div class="discipline-card">
+            <div class="disc-icon">04</div>
+            <h3>Real-Time Engines &amp; XR</h3>
+            <p>Production AR/VR spatial apps, digital twin simulations, physics snapping, AI avatars, and cross-platform Android/Windows builds.</p>
+            <div class="skill-tags">
+              <span class="skill-tag highlight">Unity 6 (URP)</span>
+              <span class="skill-tag highlight">Unreal Engine 5</span>
+              <span class="skill-tag">C# · C++</span>
+              <span class="skill-tag">Blueprints</span>
+              <span class="skill-tag">ARCore / OpenXR</span>
+              <span class="skill-tag">MetaHuman · Convai</span>
+              <span class="skill-tag">MediaPipe</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Certifications & Education -->
+    <section id="credentials">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">04 // Verified Credentials &amp; Education</div>
+            <h2>Academic Foundation &amp; Certifications</h2>
+          </div>
+          <p class="section-desc">
+            Independently verifiable Coursera certifications from Epic Games and Packt alongside an honors-level Computer Science degree.
+          </p>
+        </div>
+
+        <div class="credentials-grid">
+          <article class="cred-card">
+            <div class="cred-issuer">Epic Games · Coursera Verified</div>
+            <h3>Unreal Engine Fundamentals</h3>
+            <div class="cred-meta mono">Issued Nov 2026 · ID: ND0KWKARYZA8</div>
+            <p class="cred-details">
+              Official Epic Games curriculum covering Unreal Engine project architecture, real-time lighting, Blueprints visual scripting, asset workflows, and interactive level design.
+            </p>
+            <div class="project-actions" style="margin-top: auto;">
+              <a href="https://coursera.org/share/a996f1b0e1ae7e95678afbc3b34832d2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Verify Certificate ↗</a>
+            </div>
+          </article>
+
+          <article class="cred-card">
+            <div class="cred-issuer">Packt · Coursera Verified</div>
+            <h3>Master Unity Game Development, C# Scripting, Deployment</h3>
+            <div class="cred-meta mono">Issued Nov 2026 · ID: DB5WKTXQ2BG2</div>
+            <p class="cred-details">
+              End-to-end Unity engineering covering object-oriented C# scripting, gameplay mechanics, UI systems, performance optimization, and cross-platform deployment.
+            </p>
+            <div class="project-actions" style="margin-top: auto;">
+              <a href="https://coursera.org/share/3678cc1a7d192f9c0631021918266e52" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Verify Certificate ↗</a>
+            </div>
+          </article>
+
+          <article class="cred-card edu">
+            <div class="cred-issuer">BSCS Degree · 2020 – 2024</div>
+            <h3>B.S. in Computer Science — University of Swabi</h3>
+            <div class="cred-meta mono">CGPA 3.30 / 4.00 (77.09% · Grade B+)</div>
+            <p class="cred-details">
+              <strong>4.00 GPA Standouts:</strong> Final Year Project I &amp; II (94–95%), Artificial Intelligence (95%), Applied Physics (93%).
+              Strong foundation in Mobile App Dev (85%), OOP &amp; OOAD (84–85%), HCI (80%), and Data Structures.
+            </p>
+            <div class="mono" style="font-size: 0.74rem; color: #fcd34d; margin-top: auto;">
+              Instruction Language: 100% English
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industry Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="eyebrow">05 // Industry Experience</div>
+            <h2>Hardware Engineering &amp; UI/UX Track Record</h2>
+          </div>
+          <p class="section-desc">
+            Hands-on technical engineering background that grounds my 3D digital twins and hardware simulators in real-world mechanical &amp; systems accuracy.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <article class="exp-card">
+            <div class="exp-top">
+              <h3>Desktop Support Technician &amp; Hardware Specialist</h3>
+              <span class="exp-date">2016 – 2025</span>
+            </div>
+            <div class="exp-org">Ravi Computer — Swabi, KPK, Pakistan</div>
+            <ul class="feature-list" style="margin-bottom: 0;">
+              <li>Resolved <strong>15+ daily hardware/software tickets</strong> at <strong>95%+ first-time-fix accuracy</strong> across Windows, macOS, iOS, and Android platforms.</li>
+              <li>Reduced client hardware replacement costs by <strong>20%</strong> via component-level diagnostics, CPU/GPU/RAM/NVMe upgrades, BIOS/UEFI tuning, and thermal servicing — domain expertise directly powering my <strong>Unity AR PC Builder</strong>.</li>
+              <li>Executed <strong>100+ critical data recovery operations</strong> with zero data loss and delivered remote Tier 1–2 support via TeamViewer &amp; AnyDesk.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card">
+            <div class="exp-top">
+              <h3>Freelance UI/UX Designer &amp; Technical Consultant</h3>
+              <span class="exp-date">2018 – 2022</span>
+            </div>
+            <div class="exp-org">Self-Employed — Remote (Global Clients)</div>
+            <ul class="feature-list" style="margin-bottom: 0;">
+              <li>Translated business and product requirements into high-fidelity <strong>Figma UI/UX prototypes</strong>, improving client user retention by <strong>40%</strong>.</li>
+              <li>Managed and resolved <strong>100+ Tier-2 technical consulting tickets</strong> at <strong>100% accuracy</strong> across Windows, macOS, and productivity ecosystems.</li>
+              <li>Applied spatial visual hierarchy and clean interaction design directly to 3D HUD interfaces in Unity (uGUI) and Unreal Engine (UMG).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA -->
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <div class="eyebrow">06 // Let's Build Together</div>
+            <h2>Ready for AR/VR, Digital Twin &amp; Game Dev Roles</h2>
+            <p>
+              Actively seeking <strong>Junior Developer roles, Technical Artist positions, and Engineering Internships</strong> (Remote or Relocation).
+              Reach out directly or download my ATS-optimized A4 resume below.
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a href="assets/resume/Muhammad_Qasim_ATS_Resume_A4.pdf" download class="btn btn-primary">Download ATS Resume (PDF)</a>
+              <button class="btn btn-secondary" id="copyEmailBtn">Copy Email Address</button>
+            </div>
+          </div>
+
+          <div class="contact-links-grid">
+            <a href="mailto:Kqa185@gmail.com" class="contact-item">
+              <div>
+                <div class="label">Email</div>
+                <div class="val">Kqa185@gmail.com</div>
+              </div>
+              <span class="mono" style="color: var(--cyan);">↗</span>
+            </a>
+
+            <a href="https://wa.me/923250077817" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div>
+                <div class="label">Phone / WhatsApp</div>
+                <div class="val">+92 325-0077817</div>
+              </div>
+              <span class="mono" style="color: var(--cyan);">↗</span>
+            </a>
+
+            <a href="https://github.com/qasim185" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <div>
+                <div class="label">GitHub</div>
+                <div class="val">github.com/qasim185</div>
+              </div>
+              <span class="mono" style="color: var(--cyan);">↗</span>
+            </a>
+
+            <div class="contact-item" style="cursor: default;">
+              <div>
+                <div class="label">Location &amp; Languages</div>
+                <div class="val">Swabi, Pakistan · EN (Fluent), UR, PS</div>
+              </div>
+              <span class="mono" style="color: #6ee7b7; font-size: 0.75rem;">OPEN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© <span id="yearNow">2026</span> <strong>Muhammad Qasim Ayaz</strong> — AR/VR, Digital Twin &amp; Game Development Portfolio.</div>
+      <div class="mono" style="font-size: 0.76rem;">Unity 6 · Unreal Engine 5 · Plasticity 3D · Blender · Substance Painter</div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Image Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Preview">
+    <div class="lightbox-inner">
+      <div class="lightbox-img-box">
+        <img id="lightboxImg" src="" alt="Expanded project screenshot" />
+      </div>
+      <div class="lightbox-bar">
+        <span id="lightboxCaption"></span>
+        <div style="display: flex; gap: 8px;">
+          <button class="btn btn-secondary btn-sm" id="lbPrev">← Prev</button>
+          <button class="btn btn-secondary btn-sm" id="lbNext">Next →</button>
+          <button class="btn btn-primary btn-sm" id="lbClose">Close ✕</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Copied to clipboard!</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
