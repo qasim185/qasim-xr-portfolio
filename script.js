@@ -154,11 +154,11 @@
       caption: 'Interactive Disassembly — Holographic Cyan Magnetic Ghost Socket Snap-Install'
     },
     {
-      src: 'assets/images/aerospace/04-babbage-station-exploded.png',
-      caption: 'Babbage Space Station — 11-Module Exploded View with 183 PBR Normal-Mapped Materials'
+      src: 'assets/images/aerospace/04-babbage-station-exploded.png?v=2',
+      caption: 'Babbage Space Station — Coaxial 11-Module Exploded View with 183 PBR Normal-Mapped Materials'
     },
     {
-      src: 'assets/images/aerospace/05-side-by-side-showcase.png',
+      src: 'assets/images/aerospace/05-side-by-side-showcase.png?v=2',
       caption: 'Dual Aerospace Showcase — Raptor Engine & Babbage Space Station Side-by-Side'
     }
   ];
